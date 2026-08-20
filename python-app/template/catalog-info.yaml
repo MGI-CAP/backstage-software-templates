@@ -5,7 +5,7 @@ metadata:
   description: Dispalys the time named ${{values.app_name}}
   annotations:
     github.com/project-slug: MGI-CAP/${{values.app_name}}
-
+    backstage.io/techdocs-ref: dir:.
 spec:
   type: service
   owner: development
